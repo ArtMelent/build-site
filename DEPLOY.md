@@ -38,8 +38,11 @@
    - Framework preset: **None**
    - Build command: `npm run build`
    - Build output directory: `dist/mysite/browser`
-   - Production branch: `main`
-4. **Environment variables** (тут же або пізніше в **Settings → Variables and Secrets**):
+   - Production branch: **`master`** (не `main` — у `main` лежить стара версія сайту 2023 року)
+4. **Environment variables (advanced)** — впиши назву й значення кожної змінної. Колонки «Тип» на цьому екрані немає, це нормально:
+   усі змінні спершу додаються як звичайний текст. Після першого деплою відкрий **Settings → Variables and Secrets**,
+   натисни **Edit** біля `TELEGRAM_BOT_TOKEN` (і `RESEND_API_KEY`, якщо є) і зміни тип на **Secret** (або **Encrypt**) —
+   тоді значення ніхто не побачить у панелі. На роботу сайту це не впливає, лише на безпеку.
 
    | Змінна | Значення | Тип |
    |---|---|---|
@@ -53,7 +56,7 @@
 5. **Save and Deploy**. За 1–2 хвилини сайт буде на `назва-проєкту.pages.dev`.
    Перевір: залиш тестову заявку — вона має прийти в Telegram.
 
-Далі кожен `git push` у `main` автоматично оновлює сайт. Push в іншу гілку — окреме прев'ю-посилання.
+Далі кожен `git push` у `master` автоматично оновлює сайт. Push в іншу гілку — окреме прев'ю-посилання.
 
 ### A2. Домен
 - **Домен уже є в іншого реєстратора:** Pages → проєкт → **Custom domains → Set up a domain**.
